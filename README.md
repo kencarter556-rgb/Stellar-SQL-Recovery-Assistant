@@ -1,4 +1,5 @@
-<img width="1079" height="683" alt="image" src="https://github.com/user-attachments/assets/ebd79ab4-74a2-437c-ba8c-0519f3b2cd26" />**# Stellar SQL Recovery Assistant**
+<![Uploading SQL Server Database Repair & Recovery.png…]()
+" />**# Stellar SQL Recovery Assistant**
 
 <p align="center">
   <strong>SQL Server Database Repair & Recovery – Project Overview</strong>
