@@ -1,4 +1,7 @@
-![Uploading SQL Server Database Repair & Recovery.png…]()
+
+
+<img width="1672" height="941" alt="SQL Server Database Repair   Recovery" src="https://github.com/user-attachments/assets/57fa7f1d-60b4-46b2-8b8d-9534f3da1cac" />
+
 
 **# Stellar SQL Recovery Assistant**
 
