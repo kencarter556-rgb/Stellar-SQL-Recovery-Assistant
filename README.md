@@ -117,12 +117,6 @@ Yes. These versions are listed on the official product page.
 
 🔗 Useful Links
 
-Official Product Website
-Product Screenshots
-Stellar Support
-
-
-## Related Product
 
 [Stellar Repair for MS SQL](https://www.stellarinfo.com/sql-database-repair.php)
 
