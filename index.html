@@ -1,1 +1,150 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stellar SQL Recovery Assistant</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+  color: #202b3c;
+}
+header {
+  background: #102c52;
+  color: white;
+  padding: 22px 8%;
+}
+header h1 { margin: 0; font-size: 25px; }
+header p { margin-bottom: 0; color: #d4e2f5; }
+main {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.panel {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 15px #172b4d12;
+}
+h2 { margin-top: 0; color: #153b69; }
+.upload {
+  border: 2px dashed #9aacc4;
+  padding: 35px 15px;
+  text-align: center;
+  border-radius: 9px;
+  background: #f9fbff;
+}
+button {
+  background: #e65b27;
+  color: white;
+  border: 0;
+  padding: 13px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+button:hover { background: #c94b1c; }
+select, input { margin: 12px 0; }
+#result {
+  margin-top: 18px;
+  padding: 15px;
+  background: #eef4fb;
+  border-radius: 7px;
+  display: none;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #68788d;
+}
+a { color: #e65b27; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Stellar SQL Recovery Assistant</h1>
+  <p>SQL Server Database Diagnostic Assistant</p>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>Welcome</h2>
+    <p>Identify SQL Server database files and explore diagnostic guidance.</p>
+  </section>
+
+  <section class="panel">
+    <h2>1. Select Database File</h2>
+    <p>Select an MDF, NDF or LDF file from your computer.</p>
+    <div class="upload">
+      <input type="file" id="databaseFile"
+        accept=".mdf,.ndf,.ldf">
+      <p id="fileName">No file selected</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>2. Diagnostic Information</h2>
+    <p>Select the type of assistance you need.</p>
+    <select id="diagnostic">
+      <option value="access">Database accessibility</option>
+      <option value="corruption">Database corruption guidance</option>
+      <option value="errors">SQL Server error guidance</option>
+      <option value="recovery">Recovery options</option>
+    </select>
+    <br>
+    <button onclick="startDiagnostic()">Continue</button>
+    <div id="result"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Need Advanced SQL Database Recovery?</h2>
+    <p>Explore Stellar Repair for MS SQL for advanced database recovery capabilities.</p>
+    <a href="https://www.stellarinfo.com/sql-database-repair.php"
+       target="_blank" rel="noopener">
+       Explore Stellar Repair for MS SQL
+    </a>
+  </section>
+</main>
+
+<footer>
+  Stellar SQL Recovery Assistant | Initial Prototype
+</footer>
+
+<script>
+const fileInput = document.getElementById("databaseFile");
+
+fileInput.addEventListener("change", function() {
+  const file = this.files[0];
+  document.getElementById("fileName").textContent =
+    file ? "Selected: " + file.name : "No file selected";
+});
+
+function startDiagnostic() {
+  const file = fileInput.files[0];
+  const result = document.getElementById("result");
+
+  result.style.display = "block";
+
+  if (!file) {
+    result.textContent = "Please select a database file first.";
+    return;
+  }
+
+  const type = document.getElementById("diagnostic").value;
+
+  result.textContent =
+    "File selected: " + file.name +
+    ". This prototype can collect file information, but does not yet inspect SQL Server database contents. Diagnostic option selected: " + type + ".";
+}
+</script>
+
+</body>
+</html>
+
