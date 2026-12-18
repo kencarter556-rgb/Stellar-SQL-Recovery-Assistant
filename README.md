@@ -1,5 +1,4 @@
-
-https://raw.githubusercontent.com/mhd-shofwan/mysql-repair-tools/master/assets/mysql-banner.jpg
+![Uploading SQL Server Database Repair & Recovery.png…]()
 
 **# Stellar SQL Recovery Assistant**
 
