@@ -27,6 +27,18 @@ The software scans damaged MDF and NDF files, identifies recoverable database ob
 This repository presents an overview of the software, its features, supported SQL Server versions, and database recovery capabilities.
 
 
+## Online SQL Database Repair (No Installation)
+ 
+If you can't install software or don't have SQL Server on your machine, try [online SQL database repair](https://repair.stellarinfo.com/mssql/). It works in your browser and repairs corrupt MDF files.
+ 
+### How to Use It
+ 
+ Open the online repair page and sign in.
+ Upload your corrupt MDF file.
+ Wait for the repair to finish.
+ Preview the recovered tables and record counts.
+ Download the repaired file and verify your data.
+
 
 ## Features
 
